@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#0a0d10">
+  <title>Loomi Phase 1</title>
+  <link rel="stylesheet" href="./styles.css?v=1">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div>
+        <strong>Loomi <span>Phase 1</span></strong>
+        <small>Base propre et testable</small>
+      </div>
+      <div id="status">Prêt</div>
+    </header>
+
+    <main id="stage">
+      <img id="photo" alt="">
+      <div id="canvas"></div>
+
+      <div id="empty">
+        <div class="card">
+          <h1>Ajoute une photo</h1>
+          <p>Le crâne Loomis 3D apparaîtra par-dessus.</p>
+          <label class="btn primary">
+            Choisir une photo
+            <input id="photoInputA" type="file" accept="image/*">
+          </label>
+        </div>
+      </div>
+
+      <div class="topbar">
+        <label class="btn primary">
+          Photo
+          <input id="photoInputB" type="file" accept="image/*">
+        </label>
+        <button id="center" class="btn">Centrer</button>
+        <button id="reset" class="btn">Réinitialiser</button>
+        <button id="export" class="btn">Exporter</button>
+      </div>
+
+      <div id="hint">Glisse pour déplacer</div>
+    </main>
+
+    <section class="controls">
+      <div class="tools">
+        <button class="tool active" data-tool="move">Déplacer</button>
+        <button class="tool" data-tool="rotate">Tourner</button>
+        <button class="tool" data-tool="roll">Incliner</button>
+        <button class="tool" data-tool="scale">Taille</button>
+      </div>
+
+      <div class="presets">
+        <button data-view="front">Face</button>
+        <button data-view="three">3/4</button>
+        <button data-view="profile">Profil</button>
+        <button data-view="back">Dos</button>
+      </div>
+
+      <div class="panel">
+        <label>Gauche / droite <output id="yawOut">0°</output>
+          <input id="yaw" type="range" min="-180" max="180" value="0">
+        </label>
+        <label>Haut / bas <output id="pitchOut">0°</output>
+          <input id="pitch" type="range" min="-90" max="90" value="0">
+        </label>
+        <label>Inclinaison latérale <output id="rollOut">0°</output>
+          <input id="roll" type="range" min="-90" max="90" value="0">
+        </label>
+        <label>Transparence du crâne <output id="opacityOut">28%</output>
+          <input id="opacity" type="range" min="0" max="70" value="28">
+        </label>
+        <label>Force des lignes <output id="linesOut">94%</output>
+          <input id="lines" type="range" min="10" max="100" value="94">
+        </label>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="./app.js?v=1"></script>
+</body>
+</html>
